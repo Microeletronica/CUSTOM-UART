@@ -20,12 +20,12 @@ Inclui transmissor, receptor e gerador de baud rate, com formato de quadro confi
 ```
 CUSTOM-UART/
 ├── README.md
-├── módulos/
+├── Módulos/
 │   ├── Baud_Rate_Generator.v
 │   ├── UART_TX.v
 │   ├── UART_RX.v
 │   └── UART_top.v
-└── testbench/
+└── Testbench/
     ├── Baud_Rate_Generator_tb.v
     ├── UART_TX_tb.v
     ├── UART_RX_tb.v
